@@ -2,6 +2,14 @@
 
 Ingest / Query / Lint の時系列ログ。`## [YYYY-MM-DD] {ingest|query|lint} | 概要` の書式で1エントリ1行を起点に追記する。
 
+## [2026-09-27] ingest | 稲田友「認知的オフロードのパラドックス」(note) を概念ページ化
+
+- Source: https://note.com/u17da/n/n85f5622d51f6 （2026-07-19、無料記事。全文は他者の著作物で repo が public のため raw に置かない）
+- 新規: [concepts/認知的オフロード.md](concepts/認知的オフロード.md) — Kosmyna 2025 / Gerlich 2025 / Wang & Zhang 2026 / Bastani 2025 と U 字の三ゾーン、[学びのサイクル](concepts/学びのサイクル.md) の「そのまま使う vs 吟味する」分岐・[異知性コミュニケーション](concepts/異知性コミュニケーション.md)・[自分に対する批判的思考](concepts/自分に対する批判的思考.md) への接続、西尾 Cosense の先行思考3件（自分でやった方が早い病 / GTDとKJ法のアナロジーの言語化 / 灘校土曜講座2014）
+- 一次ソース突合で記事から直したもの: U 字は Hardman の分析ではなく Wang & Zhang 自身の事後分析（Hardman ブログの記述）。Lodge & Loble の「有害でも有益でもなく余力の使い道で決まる」はUTSリリースに無い（報告書本体は未読）。MIT 研究の第4セッションは18人。U 字の知見は大学生の自己報告調査由来で、小中学生の政策論への接続は記事側の拡張
+- 未確認のまま: Wang & Zhang 本文（出版社のボット遮断で abstract のみ）、Gerlich 原著、ノルウェーの年齢段階制、日経記事
+- 森では「認知的オフロード」「認知負債」「Bastani」ともに 0 hit（wiki_search）。本体 Cosense にも語は無い
+
 ## [2026-05-08] ingest | Day 16 — 著者の包括フィードバック（5/7 電車移動中執筆）
 
 - Source: `raw/2026-05-08-nishio-train-feedback.txt`（著者が 5/7 電車内で Wiki 全体を通読してまとめた所感・補足・再フレーミング・ingest 指示）
