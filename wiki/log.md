@@ -2,6 +2,11 @@
 
 Ingest / Query / Lint の時系列ログ。`## [YYYY-MM-DD] {ingest|query|lint} | 概要` の書式で1エントリ1行を起点に追記する。
 
+## [2026-10-01] filing-back | Kozaneba の方針と青山柊太朗の専攻を更新
+
+- [entities/Kozaneba.md](entities/Kozaneba.md): 2026-05-08 の著者見解（新しいものが作られるべき）の後に、2026-05-16 に現行改造と新規開発の並行を選んだこと（kozaneba-dev-ai）を付記。wiki森の横断照合（2026-09-30）での任意の追記
+- [entities/青山柊太朗.md](entities/青山柊太朗.md): 専攻を「コンピューターサイエンスと政治学」に更新。本人の現在のプロフィール（Substack「CS & Political Science at Columbia.」）とブロードリスニング本の著者紹介による。2024 年の自己紹介（raw）の副専攻 哲学は経緯として残した
+
 ## [2026-09-30] filing-back | wiki森の横断照合で見つかった食い違い 3 件を修正
 
 - wiki森の public wiki 12個を grasp `cross-project-spreads` で同名 handle ごとに束ね、Gemini（3.8 Flash medium / 3.1 Pro）に wiki をまたぐ食い違いを挙げさせ、Claude が原文と照らして判定した（2026-09-30、galleria の taskF）。Gemini の修正案はそのまま当てていない。3 件とも同じ wiki の中で、後から足した節に前の節が追従していなかった形。
