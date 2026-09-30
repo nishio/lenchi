@@ -2,6 +2,13 @@
 
 Ingest / Query / Lint の時系列ログ。`## [YYYY-MM-DD] {ingest|query|lint} | 概要` の書式で1エントリ1行を起点に追記する。
 
+## [2026-09-30] filing-back | wiki森の横断照合で見つかった食い違い 3 件を修正
+
+- wiki森の public wiki 12個を grasp `cross-project-spreads` で同名 handle ごとに束ね、Gemini（3.8 Flash medium / 3.1 Pro）に wiki をまたぐ食い違いを挙げさせ、Claude が原文と照らして判定した（2026-09-30、galleria の taskF）。Gemini の修正案はそのまま当てていない。3 件とも同じ wiki の中で、後から足した節に前の節が追従していなかった形。
+- [entities/Kozaneba.md](entities/Kozaneba.md): 「既知の限界」の「LLM に渡すワークフローは未解決」に、Day 16 の JSON 方針（同頁の下の節）への参照を付記。
+- [concepts/ConnectingDots.md](concepts/ConnectingDots.md): 冒頭の「三層構造」を、次の節の 4 層（Dots / Relations / Stories / Views）に揃えた。
+- [entities/デジタル民主主義.md](entities/デジタル民主主義.md): 「要 ingest 検討」を、2026-05-02 解決（[解決済みの問い](questions/解決済みの問い.md) Q14）への参照に差し替え。
+
 ## [2026-09-27] ingest | 稲田友「認知的オフロードのパラドックス」(note) を概念ページ化
 
 - Source: https://note.com/u17da/n/n85f5622d51f6 （2026-07-19、無料記事。全文は他者の著作物で repo が public のため raw に置かない）
