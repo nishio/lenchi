@@ -2,6 +2,13 @@
 
 Ingest / Query / Lint の時系列ログ。`## [YYYY-MM-DD] {ingest|query|lint} | 概要` の書式で1エントリ1行を起点に追記する。
 
+## [2026-12-10] ops | 2026-05-08 の ingest 4 回分が Mac に未 commit で残っていたので commit した
+
+- grasp-nishio の点検で、Mac の clone が origin を pull できずに止まっていて見つかった。西尾「その方針で進めて」
+- 入れたもの: 概念頁 8（IncrementalReading、学びのサイクル、常緑のノート、復習のための教材を作る、比較して学ぶ、氷山モデル、耕す・芽生える・育てる、U曲線・枠を手放す）、人物頁 2（AndyMatuschak、PiotrWozniak）、エンジニアの知的生産術2018・未解決の問い・index・CLAUDE.md の更新、raw の GPT との対話 2 つ。下にある 2026-05-08 の 4 項がその作業
+- 入れなかったもの: 前著の PDF 原本 `raw/intellitech.pdf`（public repo なので。`.gitignore` に `raw/*.pdf`）。手元で消されていた `raw/a.txt` は戻した（消すつもりだったかの記録が無い）
+- 12-04 の lint で外した [学びのサイクル](concepts/学びのサイクル.md) へのリンクを、頁が入ったので [認知的オフロード](concepts/認知的オフロード.md) に戻した
+
 ## [2026-12-04 03:01] lint | 壊れた相対リンク 2 件を直す（Day9 講演の行き先、未作成の学びのサイクル）
 
 - 機械 lint（Markdown リンク基準。森共通の lint_wiki.py は wikilink 基準なのでこの wiki では孤立・type 欠落が全件に出るが無意味）: 66 頁、inbound 0 の頁 0、index 未登録 0、壊れた相対リンク 5。
