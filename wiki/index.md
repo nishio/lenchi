@@ -133,6 +133,6 @@ LLM時代の知的生産論を構成する概念群。
 - `../raw/2026-05-03-mindtrellis-connectingdots-GPT.txt` — Day 13。GPT との4ラウンド対話。MindTrellis 解説、ConnectingDots との対比、5週間アクションプラン。**改変禁止**（当初 `wiki/concepts/gpt-mindtrellis-connectingdots-20260503.md` として誤配置されていたものを移動）
 - `../raw/2026-05-07-nishio-Q4Q5コメント.txt` — 著者が Q4・Q5 に直筆で書き加えたコメントを raw 化（[Q26](questions/未解決の問い.md) 関連、Wiki を AI 生成テキストのみに復元するため移動）。**改変禁止**
 - `../raw/2026-05-08-nishio-train-feedback.txt` — Day 16。著者が 5/7 電車移動中に書いた包括フィードバック（Q 一覧・overview への所感・新概念候補・ingest 指示）。**改変禁止**
-- `../raw/intellitech.pdf` — 著者の前著 [『エンジニアの知的生産術』(2018)](entities/エンジニアの知的生産術2018.md) の PDF 原本（273ページ、2018年8月刊）。LENCHI が問い直す対象本体。**改変禁止**
+- `../raw/intellitech.pdf` — 著者の前著 [『エンジニアの知的生産術』(2018)](entities/エンジニアの知的生産術2018.md) の PDF 原本（273ページ、2018年8月刊）。LENCHI が問い直す対象本体。**改変禁止**（public repo なので commit していない。Mac の手元だけにある、2026-12-10）
 - `../raw/2026-05-08-evergreen-notes-GPT.txt` — Andy Matuschak の Evergreen Notes 解説（[Q27](questions/未解決の問い.md) ingest 待ち #3 対応、151行）。**改変禁止**
 - `../raw/2026-05-08-incremental-reading-GPT.txt` — Piotr Wozniak の Incremental Reading / Writing 解説（[Q27](questions/未解決の問い.md) ingest 待ち #2 対応、129行）。**改変禁止**
