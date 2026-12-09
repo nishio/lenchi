@@ -1,0 +1,129 @@
+調べた範囲では、中心人物は **Piotr Wozniak / Piotr Woźniak** です。本人ページでは、SuperMemo の初期実装者であり、spaced repetition、incremental reading、neural creativity などの発案者として自己紹介されています。Incremental reading は 1999年に構想され、SuperMemo 10 / 2000 で実装されたとされています。([SuperMemo Guru][1])
+
+## 全体像
+
+**Incremental Reading** は、電子テキストを一気に読むのではなく、記事・本・抜粋・カードを優先度付きで少しずつ処理し、重要部分を Extract、Cloze、Q&A へ変換し、間隔反復で長期記憶に載せる方法です。SuperMemo のマニュアルは、入力を電子記事、出力を「よく記憶された知識」と定義し、記事のインポート、断片への分解、Q&A化、復習、情報過多の処理を基本技能として挙げています。([スーパーメモリー][2])
+
+**Incremental Writing** は、その逆方向の合成プロセスです。Incremental Reading が「外部知識を分析して自分の知識へ変換する」技法だとすれば、Incremental Writing は「断片的なアイデア、過去文書、引用、未整理メモを、優先度付きで再訪しながら文章構造へ合成する」技法です。SuperMemo Guru の説明では、Incremental Reading は分析的、Incremental Writing は統合的で、知識を semantic network として整理するものだとされています。([SuperMemo Guru][3])
+
+## 主要エッセイ・文書リスト
+
+| 優先 | 文書                                                             | 位置づけ                    | 要点                                                                                                                                              |
+| -: | -------------------------------------------------------------- | ----------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------- |
+|  1 | **Incremental reading**                                        | SuperMemo Guru の入口ページ   | Incremental reading は 2000年に生まれ、SuperMemo for Windows に実装されている、という総論。関連動画、利点、欠点、定義、歴史へのハブ。([SuperMemo Guru][4])                                 |
+|  2 | **SuperMemo: Incremental reading**                             | 実践マニュアル                 | 「多数の記事を同時に少しずつ読み、重要断片を Extract し、Cloze / Q&A にして復習する」ワークフローの詳細。初心者はここが実務上の本体。([スーパーメモリー][2])                                                    |
+|  3 | **Incremental reading step by step**                           | 最短導入                    | SuperMemo を入れる、記事をインポートする、重要断片を Alt+X で抽出、覚えたい短文を Alt+Z で Cloze 化、という最小手順。([SuperMemo Guru][5])                                                 |
+|  4 | **Advantages of incremental reading**                          | 利点の総覧                   | 情報過多の軽減、優先度づけ、注意の維持、ストレス低減、理解・記憶・創造性との関係を説明。([SuperMemo Guru][6])                                                                               |
+|  5 | **Disadvantages of incremental reading**                       | 欠点の整理                   | 学習曲線、ツール依存、誤用による時間浪費、デジタル化の必要性などを挙げる。([SuperMemo Guru][7])                                                                                      |
+|  6 | **Minimum definition of incremental reading**                  | 定義・実装基準                 | spaced repetition、extract、cloze、read points、priority queue、auto-sort / auto-postpone、知識ツリー、Web import などを最小要件として列挙。([SuperMemo Guru][8])        |
+|  7 | **History of incremental reading**                             | 歴史                      | 2000年3月27日を incremental reading の誕生日とし、1993年のハイパーテキスト連携構想、1999年の reading list、2000年の Postpone / subset learning などを時系列で説明。([SuperMemo Guru][9]) |
+|  8 | **Why is incremental reading not popular?**                    | 普及しない理由                 | 大きな知識データベースが育つまで利点が見えにくく、初期段階では価値が実感しにくいという説明。([SuperMemo Guru][10])                                                                            |
+|  9 | **How can I read faster?**                                     | 速読批判と代替案                | 読書速度は知識処理速度に従うべきで、速さそのものではなく「知識の流入」を最適化すべきだとする。Incremental reading は「今日 skim したものを後で戻す」ことで、見落とし不安を減らすという主張。([SuperMemo Guru][11])               |
+| 10 | **Incremental reading is speed-reading on steroids**           | 速読比較・実験記録               | 2014年記事の更新版。Incremental reading は初回理解と長期記憶を分離できるため速く読める、という主張と、17年にわたる自身のテスト結果を載せている。([SuperMemo Guru][12])                                     |
+| 11 | **How to read a book in an hour**                              | 本への適用                   | 本をインポートし、章・小片に分割し、Extract / Cloze / priority / subset review で処理する方法。線形読書ではなく「終わらない処理過程」として本を扱う。([SuperMemo Guru][13])                          |
+| 12 | **Harm of incremental reading**                                | 懐疑への応答                  | 「難しい科目に向かない」「ストレスになる」「害があるのでは」といった懐疑をまとめ、実際の欠点は別途 Disadvantages に整理するとしている。([SuperMemo Guru][14])                                               |
+| 13 | **Incremental writing**                                        | Incremental Writing の入口 | アイデアを書き留め、非線形に組み立てる執筆法。SuperMemo Guru のほぼ全テキストが SuperMemo 内でこの方法により書かれたとされる。([SuperMemo Guru][3])                                               |
+| 14 | **Advantages of incremental writing**                          | 利点の総覧                   | 断片的アイデアの捕獲、writer’s block の緩和、自然な創造サイクル、知識ツリーによる全体把握、優先度づけ、重複文書の統合など。([SuperMemo Guru][15])                                                     |
+| 15 | **Creativity and problem solving in SuperMemo**                | 執筆アルゴリズム                | ARTICLE ブランチと TO DO ブランチを分け、資料・引用・図・メモを優先度順に処理し、最後に文書として export するという具体的工程。([スーパーメモリー][16])                                                     |
+| 16 | **Incremental writing: Good sleep, good learning, good life**  | 実例                      | 『Science of sleep』が incremental writing で書かれた例。大量で事実密度の高い素材、過去文書、引用、図表を SuperMemo 内で優先度順に処理したと説明。([SuperMemo Guru][17])                         |
+| 17 | **Incremental writing: Problem of schooling**                  | 実例                      | 個々のアイデアを別 topic として書き、review と creative elaboration を行い、知識ツリーで本の構造へ統合する流れを説明。創造フェーズと統合フェーズを分けている。([SuperMemo Guru][18])                         |
+| 18 | **Michael Nielsen re-discovers incremental reading with Anki** | 関連事例                    | Michael Nielsen が Anki で近い方法を独自に発見した、と Wozniak が論じる記事。Anki は本格的な IR 実装ではないが、近縁実践として重要。([SuperMemo Guru][19])                                    |
+
+## 概念の芯
+
+Incremental Reading の芯は、**読む・捨てる・抜き出す・覚える・保留する**を同じ流れに入れることです。従来の読書では「読み切るか、積むか、忘れるか」になりがちですが、Incremental Reading では各断片に優先度・復習予定・文脈・派生カードを持たせます。SuperMemo の説明では、記事全体を少しずつ読み、重要部分を抽出し、抽出部分をさらに質問化し、間隔反復で記憶を維持します。([スーパーメモリー][2])
+
+この考え方では、**未処理のまま残すこと自体が失敗ではない**。むしろ、低優先度の情報を後回しにできることが、情報過多への対処になります。Priority queue は、重要な既存知識の保持と新規読書の欲求が衝突する問題を扱うための仕組みとして説明されています。([スーパーメモリー][20])
+
+Incremental Writing の芯は、**書く作業を一回の線形な集中ではなく、断片の発生・再訪・再配置・統合として扱う**ことです。大きな文章の全体像を頭の中だけに保持するのではなく、SuperMemo の collection / knowledge tree 側に外在化し、TO DO と ARTICLE を分け、未処理素材を後で扱える形にします。([SuperMemo Guru][17])
+
+## Incremental Reading の実践モデル
+
+基本手順は次の形です。
+
+1. 電子記事・本・PDF相当のテキスト・Webページを SuperMemo に入れる。
+2. 最初から完全理解を狙わず、重要そうな断片を Extract する。
+3. 後で覚える価値がある短い命題を Cloze / Q&A にする。
+4. 断片・記事・カードに優先度をつける。
+5. 重要なものから再訪し、不要なものは削除・dismiss・低優先度化する。
+6. 繰り返しの過程で、理解が追いついた断片だけを深く処理する。
+
+SuperMemo 側の説明では、初心者向けの最小手順は「記事をインポート、興味深い断片を Alt+X で Extract、覚えたい短文を Alt+Z で Cloze」に集約されています。([SuperMemo Guru][5])
+
+## Incremental Writing の実践モデル
+
+Incremental Writing は、次のような構造になります。
+
+1. 関連資料、過去文書、引用、メモ、思いつきを同じ collection に入れる。
+2. 文章の仮構造を ARTICLE ブランチとして作る。
+3. 未処理素材を TO DO ブランチに入れる。
+4. ARTICLE と TO DO を優先度付きで少しずつ再訪する。
+5. その時点で扱う価値のある断片だけを、書き換え、移動し、統合する。
+6. 期限や完成目標が近づいたら、ARTICLE ブランチを export して線形文書に整える。
+
+Wozniak は、incremental writing の工程は順番通りではなく、非予測的に交差しながら進むと説明しています。その交差が、論理構造の発達、矛盾の除去、重複素材の統合に役立つという立場です。([スーパーメモリー][16])
+
+## 周辺情報
+
+Michael Nielsen の **Augmenting Long-term Memory** は、SuperMemo そのものではなく Anki を使った長期記憶拡張のエッセイですが、研究論文を複数回 skim し、基本概念をカード化し、理解可能な範囲を徐々に広げる実践が Incremental Reading と近いです。Nielsen 自身は、自分の記述が統制実験ではなく個人的経験とルールの集積だと明記しています。([augmentingcognition.com][21])
+
+Anki には Incremental Reading 用アドオンが存在します。ただし、その README は SuperMemo の実装を由来として認めつつ、自身の機能は「比較的 bare-bones」で、長文を反復処理し既存テキストからカードを作る最小ツール群だと説明しています。([GitHub][22])
+
+Emacs 系にも近縁実装があります。`mir.el` は Emacs 内で incremental reading を行うパッケージで、import、priority、extract、dismiss、review を扱いますが、README 自身が cloze deletion などを欠くため SuperMemo の minimum definition には達していないと述べています。([GitHub][23]) Org-Drill も、Web断片を capture し、cloze deletion でドリル項目化する方法を incremental reading の近縁機能として説明しています。([orgmode.org][24])
+
+## 批判的に読むべき点
+
+Wozniak の文章は、方法の発明者・実践者による一次情報として価値があります。一方で、保持率、速度、創造性向上などの主張は、SuperMemo の内部測定や本人の長期実践に基づくものが多く、第三者による厳密な比較実験として読むべきではありません。Nielsen も Anki の経験談について、自分は記憶科学の専門家ではなく、個人的観察と非公式ルールの集積だと注意書きしています。([augmentingcognition.com][21])
+
+また、Wozniak 自身も Incremental Reading の欠点として、学習曲線、ツール習熟、誤用時の時間浪費、デジタル前提を挙げています。特に Incremental Writing は、既に Incremental Reading に熟達した人向けで、ツールキットと戦略の習得が難しいとされています。([SuperMemo Guru][7])
+
+## 読む順番の提案
+
+最初に読むなら、次の順がよいです。
+
+1. **Incremental reading step by step**
+   最短の操作イメージを掴む。([SuperMemo Guru][5])
+
+2. **SuperMemo: Incremental reading**
+   実践の本体。Extract、Cloze、優先度、オーバーフロー処理を理解する。([スーパーメモリー][2])
+
+3. **Minimum definition of incremental reading**
+   他ツールで再現する場合、何が足りないかを判定する基準になる。([SuperMemo Guru][8])
+
+4. **Advantages / Disadvantages of incremental reading**
+   効用と失敗条件を両方見る。([SuperMemo Guru][6])
+
+5. **Incremental writing** と **Creativity and problem solving in SuperMemo**
+   読書から執筆へ橋を架ける。([SuperMemo Guru][3])
+
+6. **Incremental writing: Problem of schooling**
+   本や長文を書く場合の具体例として読む。([SuperMemo Guru][18])
+
+## 一文でまとめると
+
+Incremental Reading / Writing は、知識処理を「一回で読む・一回で書く」から、「優先度付き断片を長期にわたり再訪し、読むこと・覚えること・考えること・書くことを同じ循環に入れる」方法へ移す試みです。実践価値は高そうですが、SuperMemo への依存と習熟コストが大きく、Wozniak の強い主張は一次資料として読みつつ、実証済みの一般法則としては慎重に扱うのがよいです。
+
+[1]: https://supermemo.guru/wiki/Piotr_Wozniak "Piotr Wozniak - supermemo.guru"
+[2]: https://super-memory.com/help/read.htm "SuperMemo: Incremental reading"
+[3]: https://supermemo.guru/wiki/Incremental_writing "Incremental writing - supermemo.guru"
+[4]: https://supermemo.guru/wiki/Incremental_reading "Incremental reading - supermemo.guru"
+[5]: https://supermemo.guru/wiki/Incremental_reading_step_by_step "Incremental reading step by step - supermemo.guru"
+[6]: https://supermemo.guru/wiki/Advantages_of_incremental_reading "Advantages of incremental reading - supermemo.guru"
+[7]: https://supermemo.guru/wiki/Disadvantages_of_incremental_reading "Disadvantages of incremental reading - supermemo.guru"
+[8]: https://supermemo.guru/wiki/Minimum_definition_of_incremental_reading "Minimum definition of incremental reading - supermemo.guru"
+[9]: https://supermemo.guru/wiki/History_of_incremental_reading "History of incremental reading - supermemo.guru"
+[10]: https://supermemo.guru/wiki/Why_is_incremental_reading_not_popular%3F "Why is incremental reading not popular? - supermemo.guru"
+[11]: https://supermemo.guru/wiki/How_can_I_read_faster%3F "How can I read faster? - supermemo.guru"
+[12]: https://supermemo.guru/wiki/Incremental_reading_is_speed-reading_on_steroids "Incremental reading is speed-reading on steroids - supermemo.guru"
+[13]: https://supermemo.guru/wiki/How_to_read_a_book_in_an_hour "How to read a book in an hour - supermemo.guru"
+[14]: https://supermemo.guru/wiki/Harm_of_incremental_reading "Harm of incremental reading - supermemo.guru"
+[15]: https://supermemo.guru/wiki/Advantages_of_incremental_writing "Advantages of incremental writing - supermemo.guru"
+[16]: https://super-memory.com/help/creativity.htm "SuperMemo: Creativity and problem solving in SuperMemo"
+[17]: https://supermemo.guru/wiki/Incremental_writing%3A_Good_sleep%2C_good_learning%2C_good_life "Incremental writing: Good sleep, good learning, good life - supermemo.guru"
+[18]: https://supermemo.guru/wiki/Incremental_writing%3A_Problem_of_schooling "Incremental writing: Problem of schooling - supermemo.guru"
+[19]: https://supermemo.guru/wiki/Michael_Nielsen_re-discovers_incremental_reading_with_Anki "Michael Nielsen re-discovers incremental reading with Anki - supermemo.guru"
+[20]: https://super-memory.com/help/priority.htm "SuperMemo: Priority queue"
+[21]: https://augmentingcognition.com/ltm.html "Augmenting Long-term Memory"
+[22]: https://github.com/tvhong/incremental-reading "GitHub - tvhong/incremental-reading: Anki add-on providing incremental reading features"
+[23]: https://github.com/gvalson/mir.el "GitHub - gvalson/mir.el: An incremental reading package for emacs. · GitHub"
+[24]: https://orgmode.org/worg/org-contrib/org-drill.html "org-drill.el – flashcards and spaced repetition for org-mode"

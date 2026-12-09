@@ -22,6 +22,75 @@ Ingest / Query / Lint の時系列ログ。`## [YYYY-MM-DD] {ingest|query|lint} 
 - 未確認のまま: Wang & Zhang 本文（出版社のボット遮断で abstract のみ）、Gerlich 原著、ノルウェーの年齢段階制、日経記事
 - 森では「認知的オフロード」「認知負債」「Bastani」ともに 0 hit（wiki_search）。本体 Cosense にも語は無い
 
+## [2026-05-08] ingest | Evergreen Notes (Matuschak) と Incremental Reading/Writing (Wozniak) を ingest
+
+- Source: `raw/2026-05-08-evergreen-notes-GPT.txt`（Evergreen Notes 解説、151行）, `raw/2026-05-08-incremental-reading-GPT.txt`（IR/IW 解説、129行）
+- 経緯: [Q27](questions/未解決の問い.md) の ingest 待ち #2（SuperMemo IR）と #3（Evergreen Notes）に対応する素材を著者が raw に追加。**これで Q27 の3つの ingest 待ちすべてが完了**
+- 新規ページ:
+  - [concepts/常緑のノート.md](concepts/常緑のノート.md) — Matuschak の Evergreen Notes。**重要発見**: LENCHI Wiki が Evergreen Notes 原則をほぼ全項目（atomic / concept-oriented / densely linked / associative > hierarchical / write for self）で**暗黙に運用していた**ことを対応マップで明示化。LENCHI 独自貢献（二層分離 / 後段としてのWiki / Wikiの人格化）が LLM 時代の追加層として位置付けられた
+  - [concepts/IncrementalReading.md](concepts/IncrementalReading.md) — Wozniak の IR/IW。**Q27 Q-tracking 再設計の直接の参照点**として、現行 LENCHI 二分法 → IR priority queue+復習間隔への対応表を整理。LENCHI 三層構造（chapters/questions/concepts）と IW（ARTICLE/TO DO/中間素材）の写像も明文化
+  - [entities/AndyMatuschak.md](entities/AndyMatuschak.md) — 短い entity（Quantum Country, Orbit, notes.andymatuschak.org）
+  - [entities/PiotrWozniak.md](entities/PiotrWozniak.md) — 短い entity（SuperMemo, SM-2, IR/IW、批判的視点）
+- 既存ページ更新:
+  - [questions/未解決の問い.md](questions/未解決の問い.md) Q27 — ingest 待ち #2 と #3 を取得完了に。**「3つすべての ingest 完了。試作は著者指示により行わない。設計見取り図のみ整理」**を明記
+  - [index.md](index.md) — 新概念2件・新 entity 2件・新 raw 2件を登録
+- 設計判断:
+  - **LENCHI Wiki = Evergreen Notes の (LLM 時代版) 実装** という認識が今回の ingest で確立された。今後この対応を意識的に運用することで、Matuschak 側の知見を吸収しやすくなる
+  - 著者保留点（穴埋め変換にしっくりこない）への LLM 時代の応答候補を [IncrementalReading](concepts/IncrementalReading.md) に書いたが、**試作はしない**（著者指示）。関係性を記録するに留める ([feedback memory](../../../.claude/projects/-Users-nishio-lenchi/memory/feedback_relations_over_drafts.md) 参照)
+  - 既存概念ページ（[想起の設計](concepts/想起の設計.md)・[後段としてのWiki](concepts/後段としてのWiki.md)・[復習のための教材を作る](concepts/復習のための教材を作る.md)）への深い書き換えは行わず、新概念ページから前者へリンクする形で連関を記録（同じく feedback memory に従う）
+
+## [2026-05-08] ingest | 前著(2018) Ch4「復習のための教材を作る」を概念ページ化
+
+- 経緯: 前 ingest で「読みの深さ十分か？」と確認したところ、著者が「**Ch4 後半（特に Incremental Reading・人に教える・レバレッジメモ）は LENCHI 後段としてのWiki と直結しそう、いいね**」と GO サイン
+- 読み直し: 印刷 pp.137〜141（PDF 155〜159）。**当初のサンプリング読みでは見落としていたが、本書 p.139〜140 に Wozniak の Incremental Reading が著者の保留点付きで紹介済み**だったことを発見 — Q27 ingest 待ち #2 が部分的にここで満たされている
+- 新規ページ:
+  - [concepts/復習のための教材を作る.md](concepts/復習のための教材を作る.md)（Ch4 pp.137〜141）— 著者が「読書の目的として一番のお勧め」と明言する3段階の進化（レバレッジメモ→IR→人に教える）。LENCHI [後段としてのWiki](concepts/後段としてのWiki.md)・[ナラティブの価値](concepts/ナラティブの価値.md)（二層分離）・[社会的トリガー](concepts/社会的トリガー.md) の本書側ソース
+- 既存ページ更新:
+  - [entities/エンジニアの知的生産術2018.md](entities/エンジニアの知的生産術2018.md) — 概念ページ化済みリストに追加
+  - [index.md](index.md) — 新概念を追加登録
+  - [questions/未解決の問い.md](questions/未解決の問い.md) Q27 ingest待ち #2 — Wozniak IR を「**部分対応**」に格下げ。著者の保留点（IRの十分濃縮メモへの対応未解決、穴埋め変換へのしっくりこなさ）をそのまま LENCHI の問いに昇格できることを記録
+- 設計判断:
+  - 本書のレバレッジメモ3デメリット（文脈分離・量増加・読み返し設計失敗）と、LENCHI の二層分離（raw/wiki）+ 相互リンク + 出典セクションの設計が **直接の解になっている** ことを概念ページに明記。これは LENCHI Wiki 自体の設計合理性の本書側根拠
+  - **AI が「関係しそう」と感じた連関を記録すること自体に価値がある**（著者からの本セッションのフィードバック）。Ch4 後半→後段としてのWiki の連関は、ドラフトに昇華させる前にこの概念ページとして関係性を記述として残した
+
+## [2026-05-08] ingest | 前著(2018) Ch1/Ch6 由来概念を 4 件切り出し
+
+- 経緯: 前 ingest で entity 末尾に「保留」として並べていた5候補について、著者が「**自分経営戦略以外は現時点でも有用**」と判断。Ch7 自分経営戦略のみ保留にし、4 件を概念ページとして独立化
+- 新規ページ:
+  - [concepts/比較して学ぶ.md](concepts/比較して学ぶ.md)（Ch1 pp.39〜43）— 「同じ」と「違う」の間に注目する弁証法。LLM 時代の更新: 異知性コミュニケーション・Wikiの人格化・フラクタル要約・思考の熟成 と接続
+  - [concepts/耕す・芽生える・育てる.md](concepts/耕す・芽生える・育てる.md)（Ch6 pp.181〜186）— Young/川喜田/Scharmer から抽出された3フェーズ。「**芽生えは管理できない**」が中核命題。創発的アプローチの上流
+  - [concepts/氷山モデル.md](concepts/氷山モデル.md)（Ch6 pp.188, 200〜207）— Polanyi 暗黙知の3層図解。中間層「公共の言葉と私的な言葉」が LLM 時代の鍵。まだ言語化できない近さの上流
+  - [concepts/U曲線・枠を手放す.md](concepts/U曲線・枠を手放す.md)（Ch6 pp.185, 189〜190, 211）— Scharmer U理論。Voice of Judgement/Cynicism/Fear の3壁。自分に対する批判的思考の上流。**LLM が変えにくい中核は Sensing→Presensing**
+- 既存ページ更新:
+  - [entities/エンジニアの知的生産術2018.md](entities/エンジニアの知的生産術2018.md) — 「概念ページ化保留」セクションを「化済み」+「保留（自分経営戦略のみ）」に書き換え
+  - [index.md](index.md) — 新概念4件を追加登録
+- 設計判断:
+  - **PDF ページ番号と印刷ページ番号にオフセットがある**（PDF page = 印刷ページ + 18）。今後 `raw/intellitech.pdf` を引くときは印刷ページ + 18 で参照する。本ログ・各概念ページの引用ページ番号は **印刷ページ番号** で統一
+  - Ch7「自分経営戦略」を保留にした理由: 本書 [overview](overview.md) で「特定の期日までに書籍を出すプロジェクトではない」「想定読者は10年後に改訂版を出すかもしれない自分」と再定義済みであり、職業選択戦略としての「自分経営戦略」は LENCHI の現運用に直接効かない。**LLM 時代の「何を学ぶかは事後的に決まる」議論として再評価する余地はある**（[Q15](questions/未解決の問い.md) 関連、必要時に切り出す）
+
+## [2026-05-08] ingest | 前著『エンジニアの知的生産術』(2018) PDF 原本 ingest
+
+- Source: `raw/intellitech.pdf`（273ページ、2018年8月刊、技術評論社 WEB+DB PRESS plus シリーズ）
+- 経緯: LENCHI overview と第一章は本書を「**問い直す対象**」と位置づけているが、これまで [entities/エンジニアの知的生産術2018.md](entities/エンジニアの知的生産術2018.md) は Scrapbox メモ（章番号や構成）に基づく暫定情報のみで「詳細は要原典確認」と注記されていた。著者が PDF を `raw/` に追加したため正典化
+- **章構成の訂正**: 既存 entity ページは6章構成として記述していたが、PDF 原典では **7章構成**。第1章「**新しいことを学ぶには**」（学びのサイクル本体、p.1-47）が抜け落ちていた。各章番号も 1 ずつズレていたものを訂正:
+  1. 新しいことを学ぶには（学びのサイクル）
+  2. やる気を出すには
+  3. 記憶を鍛えるには
+  4. 効率的に読むには
+  5. 考えをまとめるには
+  6. アイデアを思い付くには
+  7. 何を学ぶかを決めるには
+- 既存ページ更新:
+  - [entities/エンジニアの知的生産術2018.md](entities/エンジニアの知的生産術2018.md) — 章構成を PDF で全章検証、各章のキー概念を追加、LENCHI 概念との接続マップ（13行）を新設
+  - [questions/未解決の問い.md](questions/未解決の問い.md) — Q27 ingest 待ちリスト #1（著者の Spaced Repetition 議論）を**取得完了**に更新
+  - [index.md](index.md) — 新概念 [学びのサイクル](concepts/学びのサイクル.md) と新 raw `intellitech.pdf` を登録
+- 新規ページ:
+  - [concepts/学びのサイクル.md](concepts/学びのサイクル.md) — 情報収集→モデル化→検証の三要素。本書全体を貫く骨格、LENCHI overview の中心テーゼの基礎層
+- 読み戦略: 273ページ全文ではなく、**目次（pp.i-x、xi-xviii）+ 各章の冒頭・本論の核心セクション + 章末まとめ** をサンプリング読み（約75ページ）。十分な再現性のために PDF 全体を raw として保存、本 entity ページが「目次的アクセスポイント」として機能する設計
+- 概念ページ化保留（[entities/エンジニアの知的生産術2018.md](entities/エンジニアの知的生産術2018.md) 末尾に候補列挙）:
+  - 比較して学ぶ（Ch1）／耕す・芽生える・育てる（Ch6）／氷山モデル（Ch6）／U曲線・枠を手放す（Ch6）／自分経営戦略（Ch7）
+  - 必要になったタイミングで切り出す（[Q13/Q15](questions/未解決の問い.md)）
+
 ## [2026-05-08] ingest | Day 16 — 著者の包括フィードバック（5/7 電車移動中執筆）
 
 - Source: `raw/2026-05-08-nishio-train-feedback.txt`（著者が 5/7 電車内で Wiki 全体を通読してまとめた所感・補足・再フレーミング・ingest 指示）

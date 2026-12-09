@@ -1,2 +1,5 @@
 .DS_Store
 *.swp
+
+# 著作物の原本（public repo なので入れない）
+raw/*.pdf

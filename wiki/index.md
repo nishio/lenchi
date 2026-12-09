@@ -51,6 +51,14 @@ LLM時代の知的生産論を構成する概念群。
 - [まだ言語化できない近さ](concepts/まだ言語化できない近さ.md) — Kozaneba の独自ニッチ。意味関係の明示前の概念間距離
 - [分布としての他者](concepts/分布としての他者.md) — ブロードリスニングを狭く取り直した本書での扱い
 - [認知的オフロード](concepts/認知的オフロード.md) — AIへの委任量と学びの深さはU字（中途半端が最悪）。吟味と委任は協働志向から同時に出る。空いた余力の使い道と、その設計を誰がやるかが論点。2026-09 note記事から ingest
+- [学びのサイクル](concepts/学びのサイクル.md) — 情報収集→モデル化→検証。前著(2018)の骨格、LENCHI の中心テーゼの基礎層
+- [比較して学ぶ](concepts/比較して学ぶ.md) — 「同じ」と「違う」の間に注目する弁証法。前著(2018)Ch1由来、異知性コミュニケーションの上流
+- [耕す・芽生える・育てる](concepts/耕す・芽生える・育てる.md) — アイデア発想3フェーズ。前著(2018)Ch6由来、創発的アプローチの上流
+- [氷山モデル](concepts/氷山モデル.md) — 言語化済みは一角、海面下に身体感覚・違和感・暗黙知。前著(2018)Ch6由来、まだ言語化できない近さの上流
+- [U曲線・枠を手放す](concepts/U曲線・枠を手放す.md) — Scharmer U理論。Voice of Judgement/Cynicism/Fearの3壁。自分に対する批判的思考の上流
+- [復習のための教材を作る](concepts/復習のための教材を作る.md) — レバレッジメモ→IR→人に教える。前著(2018)Ch4由来、後段としてのWiki/ナラティブの価値の上流
+- [常緑のノート](concepts/常緑のノート.md) — Andy Matuschak の Evergreen Notes。LENCHI Wiki 設計の暗黙の継承元（atomic/concept-oriented/densely linked等）
+- [IncrementalReading](concepts/IncrementalReading.md) — Piotr Wozniak の IR/IW。Q27 Q-tracking 再設計の直接の参照点
 
 ## 3. エンティティ（entities/）
 
@@ -80,6 +88,8 @@ LLM時代の知的生産論を構成する概念群。
   - [ブロードリスニング本](entities/ブロードリスニング本.md) — 並走中の別書籍（2026-09 出版予定）
 - 外部研究
   - [MindTrellis](entities/MindTrellis.md) — AIと共同編集する知識グラフ研究（arXiv:2604.23129、Day 13で取り込み）
+  - [Andy Matuschak](entities/AndyMatuschak.md) — Evergreen Notes 提唱者。LENCHI Wiki 設計の暗黙の継承元
+  - [Piotr Wozniak](entities/PiotrWozniak.md) — SuperMemo / Incremental Reading 開発者。Q27 の参照点
 
 ## 4. タイムライン（timeline/）
 
@@ -123,3 +133,6 @@ LLM時代の知的生産論を構成する概念群。
 - `../raw/2026-05-03-mindtrellis-connectingdots-GPT.txt` — Day 13。GPT との4ラウンド対話。MindTrellis 解説、ConnectingDots との対比、5週間アクションプラン。**改変禁止**（当初 `wiki/concepts/gpt-mindtrellis-connectingdots-20260503.md` として誤配置されていたものを移動）
 - `../raw/2026-05-07-nishio-Q4Q5コメント.txt` — 著者が Q4・Q5 に直筆で書き加えたコメントを raw 化（[Q26](questions/未解決の問い.md) 関連、Wiki を AI 生成テキストのみに復元するため移動）。**改変禁止**
 - `../raw/2026-05-08-nishio-train-feedback.txt` — Day 16。著者が 5/7 電車移動中に書いた包括フィードバック（Q 一覧・overview への所感・新概念候補・ingest 指示）。**改変禁止**
+- `../raw/intellitech.pdf` — 著者の前著 [『エンジニアの知的生産術』(2018)](entities/エンジニアの知的生産術2018.md) の PDF 原本（273ページ、2018年8月刊）。LENCHI が問い直す対象本体。**改変禁止**
+- `../raw/2026-05-08-evergreen-notes-GPT.txt` — Andy Matuschak の Evergreen Notes 解説（[Q27](questions/未解決の問い.md) ingest 待ち #3 対応、151行）。**改変禁止**
+- `../raw/2026-05-08-incremental-reading-GPT.txt` — Piotr Wozniak の Incremental Reading / Writing 解説（[Q27](questions/未解決の問い.md) ingest 待ち #2 対応、129行）。**改変禁止**
