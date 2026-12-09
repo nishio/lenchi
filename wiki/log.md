@@ -2,6 +2,14 @@
 
 Ingest / Query / Lint の時系列ログ。`## [YYYY-MM-DD] {ingest|query|lint} | 概要` の書式で1エントリ1行を起点に追記する。
 
+## [2026-12-04 03:01] lint | 壊れた相対リンク 2 件を直す（Day9 講演の行き先、未作成の学びのサイクル）
+
+- 機械 lint（Markdown リンク基準。森共通の lint_wiki.py は wikilink 基準なのでこの wiki では孤立・type 欠落が全件に出るが無意味）: 66 頁、inbound 0 の頁 0、index 未登録 0、壊れた相対リンク 5。
+- [questions/未解決の問い.md](questions/未解決の問い.md) Q9: `Day9-講演.md` → `../timeline/Day9-講演.md`。
+- [concepts/認知的オフロード.md](concepts/認知的オフロード.md): 2026-09-27 ingest で張った `学びのサイクル.md` は頁が無い。リンクを外し lint 印で概念頁の候補と書いた（作るかは ingest で判断）。
+- 残したもの: [chapters/第二章.md](chapters/第二章.md) の `Day1Kozaneba` / `Day3Kozaneba` は Cosense ページ名らしい拡張子なしの相対リンクで、どこへ向けるかは判断が要るので触らない。本 log の 2026-09-27 entry 内の同じ切れたリンクは log なので触らない。
+- 意味的: 前回 lint（2026-05-08）以降の 09-27 ingest・09-30 横断照合・10-01 更新を見た。新たな矛盾は見つからなかった。
+
 ## [2026-10-01] filing-back | Kozaneba の方針と青山柊太朗の専攻を更新
 
 - [entities/Kozaneba.md](entities/Kozaneba.md): 2026-05-08 の著者見解（新しいものが作られるべき）の後に、2026-05-16 に現行改造と新規開発の並行を選んだこと（kozaneba-dev-ai）を付記。wiki森の横断照合（2026-09-30）での任意の追記
