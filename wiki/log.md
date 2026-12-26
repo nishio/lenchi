@@ -17,7 +17,7 @@ Ingest / Query / Lint の時系列ログ。`## [YYYY-MM-DD] {ingest|query|lint} 
 
 ## [2026-12-10] ops | 2026-05-08 の ingest 4 回分が Mac に未 commit で残っていたので commit した
 
-- grasp-nishio の点検で、Mac の clone が origin を pull できずに止まっていて見つかった。西尾「その方針で進めて」
+- 西尾の横断の作業場（非公開）からの点検で、Mac の clone が origin を pull できずに止まっていて見つかった。西尾「その方針で進めて」
 - 入れたもの: 概念頁 8（IncrementalReading、学びのサイクル、常緑のノート、復習のための教材を作る、比較して学ぶ、氷山モデル、耕す・芽生える・育てる、U曲線・枠を手放す）、人物頁 2（AndyMatuschak、PiotrWozniak）、エンジニアの知的生産術2018・未解決の問い・index・CLAUDE.md の更新、raw の GPT との対話 2 つ。下にある 2026-05-08 の 4 項がその作業
 - 入れなかったもの: 前著の PDF 原本 `raw/intellitech.pdf`（public repo なので。`.gitignore` に `raw/*.pdf`）。手元で消されていた `raw/a.txt` は戻した（消すつもりだったかの記録が無い）
 - 12-04 の lint で外した [学びのサイクル](concepts/学びのサイクル.md) へのリンクを、頁が入ったので [認知的オフロード](concepts/認知的オフロード.md) に戻した
@@ -32,7 +32,7 @@ Ingest / Query / Lint の時系列ログ。`## [YYYY-MM-DD] {ingest|query|lint} 
 
 ## [2026-10-01] filing-back | Kozaneba の方針と青山柊太朗の専攻を更新
 
-- [entities/Kozaneba.md](entities/Kozaneba.md): 2026-05-08 の著者見解（新しいものが作られるべき）の後に、2026-05-16 に現行改造と新規開発の並行を選んだこと（kozaneba-dev-ai）を付記。wiki森の横断照合（2026-09-30）での任意の追記
+- [entities/Kozaneba.md](entities/Kozaneba.md): 2026-05-08 の著者見解（新しいものが作られるべき）の後に、2026-05-16 に現行改造と新規開発の並行を選んだこと（非公開の Kozaneba の開発記録による）を付記。wiki森の横断照合（2026-09-30）での任意の追記
 - [entities/青山柊太朗.md](entities/青山柊太朗.md): 専攻を「コンピューターサイエンスと政治学」に更新。本人の現在のプロフィール（Substack「CS & Political Science at Columbia.」）とブロードリスニング本の著者紹介による。2024 年の自己紹介（raw）の副専攻 哲学は経緯として残した
 
 ## [2026-09-30] filing-back | wiki森の横断照合で見つかった食い違い 3 件を修正
